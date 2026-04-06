@@ -1,0 +1,280 @@
+
+:root {
+  --cor-primaria: #2980b9;
+  --cor-secundaria: #e3e5e6;
+  --cor-texto: #2c3e50;
+  --verde: #22c55e;
+  --vermelho: #ef4444;
+  --verde-escuro: #166534;
+  --vermelho-escuro: #991b1b;
+  --borda-radius: 16px;
+  --sombra: 0 6px 18px rgba(0,0,0,0.12);
+  --transicao: all 0.3s ease-in-out;
+}
+
+
+* { 
+  box-sizing: border-box; 
+  margin:0; 
+  padding:0; 
+  font-family:'Roboto', sans-serif; 
+  scroll-behavior:smooth; 
+}
+
+body {
+  background: linear-gradient(135deg, #2980b9 0%, #6dd5fa 50%, #ffffff 100%);
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+  line-height:1.6;
+}
+
+
+.icon {
+  position: absolute;
+  width: 70px;
+  height: 70px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  opacity: 0.55;
+  pointer-events: none;
+  animation: float 8s ease-in-out infinite alternate;
+  z-index:1;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(10deg); }
+  100% { transform: translateY(0px) rotate(-10deg); }
+}
+
+.icon1 { top:5%; left:5%; background-image: url('https://img.icons8.com/color/96/security-checked.png'); }
+.icon2 { top:10%; right:5%; background-image: url('https://img.icons8.com/color/96/password.png'); }
+.icon3 { top:15%; left:20%; background-image: url('https://img.icons8.com/color/96/cyber-security.png'); }
+.icon4 { top:25%; right:20%; background-image: url('https://img.icons8.com/color/96/data-protection.png'); }
+.icon5 { top:35%; left:10%; background-image: url('https://img.icons8.com/color/96/encrypted.png'); }
+.icon6 { top:40%; right:15%; background-image: url('https://img.icons8.com/color/96/firewall.png'); }
+.icon7 { bottom:5%; left:5%; background-image: url('https://img.icons8.com/color/96/certificate.png'); }
+.icon8 { bottom:10%; right:10%; background-image: url('https://img.icons8.com/color/96/ssl.png'); }
+.icon9 { bottom:20%; left:15%; background-image: url('https://img.icons8.com/color/96/backup.png'); }
+.icon10 { bottom:25%; right:20%; background-image: url('https://img.icons8.com/color/96/antivirus.png'); }
+.icon11 { top:50%; left:40%; background-image: url('https://img.icons8.com/color/96/https.png'); }
+.icon12 { top:55%; right:35%; background-image: url('https://img.icons8.com/color/96/network.png'); }
+.icon13 { top:60%; left:10%; background-image: url('https://img.icons8.com/color/96/malware.png'); }
+.icon14 { bottom:35%; left:25%; background-image: url('https://img.icons8.com/color/96/vpn.png'); }
+.icon15 { top:30%; left:50%; background-image: url('https://img.icons8.com/color/96/firewall.png'); }
+.icon16 { top:20%; right:50%; background-image: url('https://img.icons8.com/color/96/password.png'); }
+.icon17 { bottom:50%; left:40%; background-image: url('https://img.icons8.com/color/96/security-checked.png'); }
+.icon18 { bottom:20%; right:50%; background-image: url('https://img.icons8.com/color/96/data-protection.png'); }
+.icon19 { top:70%; left:30%; background-image: url('https://img.icons8.com/color/96/encrypted.png'); }
+.icon20 { bottom:15%; right:30%; background-image: url('https://img.icons8.com/color/96/backup.png'); }
+
+
+header {
+  background-color: var(--cor-primaria);
+  color:white;
+  padding:1.5rem;
+  text-align:center;
+  border-bottom-left-radius: var(--borda-radius);
+  border-bottom-right-radius: var(--borda-radius);
+  box-shadow: var(--sombra);
+  position: relative;
+  z-index: 2;
+}
+
+nav { 
+  display:flex; 
+  justify-content:center; 
+  gap:1.5rem; 
+  flex-wrap: wrap; 
+}
+
+nav a {
+  text-decoration:none;
+  color:white;
+  font-weight:700;
+  padding:0.8rem 1.4rem;
+  border-radius:24px;
+  background-color:#1f6ea3;
+  transition: var(--transicao);
+  font-size:1.6rem;
+}
+
+nav a:hover { background-color:#174f74; }
+
+
+.main-content {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:1rem;
+  min-height:calc(100vh - 140px);
+  position: relative;
+  z-index: 2;
+}
+
+.container-quiz {
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: var(--borda-radius);
+  box-shadow: var(--sombra);
+  max-width:700px; 
+  width:90%;
+  padding:2rem; 
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  gap:1.5rem;
+  text-align:center;
+  border: 2px solid var(--cor-primaria);
+  position: relative;
+  z-index: 3;
+}
+
+
+#inicio {
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+#inicio p{
+  font-size:2rem;
+  font-weight:600;
+  color:#2c3e50;
+}
+
+#inicio img#logoQuiz {
+  margin-top: 1rem;
+  max-width: 250px;
+  width: 80%;
+  height: auto;
+  border-radius: var(--borda-radius);
+  box-shadow: var(--sombra);
+}
+
+
+.perguntas { 
+  font-size:1.5rem; 
+  font-weight:700; 
+  margin-bottom:1rem; 
+}
+
+
+.respostas-container { 
+  display:flex; 
+  flex-wrap: wrap; 
+  justify-content:center; 
+  gap:1rem; 
+  width:100%; 
+}
+
+.respostas-container button {
+  flex:1 1 40%;
+  min-width:140px;
+  background-color:var(--cor-primaria);
+  border:none;
+  border-radius:var(--borda-radius);
+  padding:1rem 1.2rem;
+  font-size:1.3rem;
+  font-weight:bold;
+  cursor:pointer;
+  transition: var(--transicao);
+  box-shadow: var(--sombra);
+  color:white;
+}
+
+.respostas-container button:hover { 
+  transform:translateY(-2px); 
+  background-color:#2573a6; 
+}
+
+.correto { background-color: var(--verde) !important; color:white; }
+.errado { background-color: var(--vermelho) !important; color:white; }
+
+
+.button-quiz {
+  max-width:250px;
+  width:100%;
+  padding:1rem 1.2rem;
+  border-radius:var(--borda-radius);
+  border:none;
+  background-color:var(--cor-primaria);
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  font-size:1.2rem;
+  transition: var(--transicao);
+}
+
+.button-quiz:hover { 
+  transform:translateY(-2px); 
+  background-color:#2573a6; 
+}
+
+
+#barraProgresso {
+  width:100%;
+  height:20px;
+  background-color:#eee;
+  border-radius:5px;
+  margin-bottom:20px;
+}
+
+#progresso {
+  height:100%;
+  width:0%;
+  background-color:var(--cor-primaria);
+  border-radius:5px;
+  transition: width 0.5s ease;
+}
+
+
+#resultado {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-top: 1rem;
+}
+
+
+.explicacao {
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+  padding: 1rem;
+  border-radius: var(--borda-radius);
+  background-color: #f1f5f9;
+  color: #2c3e50;
+  box-shadow: var(--sombra);
+  max-width: 90%;
+}
+
+
+footer {
+  text-align:center;
+  padding:1.2rem;
+  background-color: var(--cor-primaria); 
+  color:white; 
+  border-top-left-radius: var(--borda-radius);
+  border-top-right-radius: var(--borda-radius);
+  box-shadow:0 -6px 18px rgba(0,0,0,0.12);
+  font-size:0.95rem;
+  margin-top:1rem;
+}
+
+.esconde-elemento { display:none; }
+
+
+@media(max-width:768px){
+  .container-quiz { padding:1.5rem; width:95%; }
+  .perguntas { font-size:1.3rem; }
+  .respostas-container { flex-direction:column; }
+  .respostas-container button, 
+  .button-quiz { 
+    font-size:1.1rem; 
+    padding:0.9rem; 
+    min-width:100%; 
+  }
+  .icon { width:50px; height:50px; opacity:0.4; }
+}

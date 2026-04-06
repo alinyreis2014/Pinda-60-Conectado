@@ -1,0 +1,390 @@
+/* ===== Estilos Globais ===== */
+body, html {
+  margin:0;
+  padding:0;
+  font-family: 'Arial', sans-serif;
+  font-size:18px;
+  background:#f5f5f5;
+  scroll-behavior: smooth;
+  color:#333;
+}
+
+header {
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: #2980b9;
+  color: white;
+  padding: 15px 0;
+  box-sizing: border-box;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2); 
+}
+
+.container {
+  max-width:1100px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 20px;
+}
+
+.logo {
+  width:90px;
+}
+
+nav {
+  display: flex;
+  gap: 25px; 
+}
+
+nav a {
+  color:white;
+  text-decoration:none;
+  font-size:22px;
+  padding:10px 0;
+  position: relative;
+  transition: all 0.3s ease;
+  font-weight:600;
+  white-space: nowrap; 
+}
+
+nav a::after {
+  content:'';
+  position:absolute;
+  left:0;
+  bottom:-5px;
+  width:0%;
+  height:3px;
+  background:white;
+  transition: width 0.3s ease;
+  border-radius:2px;
+}
+
+nav a:hover::after {
+  width:100%;
+}
+
+nav a.ativo {
+  color:#dff6ff;
+}
+
+
+.hero{
+  text-align:center;
+  padding:80px 20px;
+  background: linear-gradient(135deg, #f0f8ff, #ffffff);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin:20px;
+  opacity:0;
+  transform: translateY(50px);
+  transition: all 1s ease;
+}
+
+.hero.visible{
+  opacity:1;
+  transform: translateY(0);
+}
+
+.hero h1{
+  font-size:42px;
+  color:#0a3d62;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:20px;
+  line-height:1.7;
+  max-width:800px;
+  margin: 10px auto;
+}
+
+.frase-destaque{
+  font-size:24px;
+  margin:25px 0;
+  color:#000;
+}
+
+.mensagem-acolhedora{
+  font-size:20px;
+  margin-bottom:25px;
+}
+
+
+.botoes-hero{
+  margin-top:20px;
+}
+
+.botao{
+  display:inline-block;
+  margin:10px;
+  padding:15px 25px;
+  background:#1e90ff;
+  color:white;
+  text-decoration:none;
+  border-radius:8px;
+  font-size:18px;
+  transition: all 0.3s ease;
+}
+
+.botao:hover{
+  background:#0f6ad8;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.imagem-inicial{
+  display:block;
+  margin:40px auto;
+  max-width:300px;
+  width:100%;
+  border-radius:15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  border: 3px solid #ffffff;
+  opacity:0;
+  transform: translateY(50px);
+  transition: all 1s ease;
+}
+
+.imagem-inicial.visible{
+  opacity:1;
+  transform: translateY(0);
+}
+
+.imagem-inicial:hover{
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+
+.info, .benefits-section, .cards-section{
+  padding:40px 20px;
+  max-width:900px;
+  margin:auto;
+  background:white;
+  border-radius:15px;
+  margin-bottom:30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  opacity:0;
+  transform: translateY(50px);
+  transition: all 1s ease;
+}
+
+.info.visible, .benefits-section.visible, .cards-section.visible{
+  opacity:1;
+  transform: translateY(0);
+}
+
+.info h2, .benefits-section h2, .cards-section h2{
+  font-size:32px;
+  color:#0a3d62;
+  text-align:center;
+  margin-bottom:25px;
+}
+
+.info p, .benefits-section p{
+  font-size:20px;
+  line-height:1.7;
+  margin-bottom:25px;
+  text-align:center;
+}
+
+.benefits{
+  list-style:none;
+  padding:0;
+  max-width:600px;
+  margin:20px auto 0 auto;
+}
+
+.benefits li{
+  display:flex;
+  align-items:center;
+  font-size:20px;
+  margin-bottom:15px;
+  line-height:1.6;
+}
+
+.benefits li .icon-animate{
+  display:inline-block;
+  margin-right:10px;
+  font-size:28px;
+  animation: pulse 2s infinite;
+}
+
+.benefits li .benefit-text{
+  flex:1;
+}
+
+@keyframes pulse{
+  0%, 100% {transform: scale(1);}
+  50% {transform: scale(1.2);}
+}
+
+.cards-carousel{
+  display:flex;
+  overflow-x:auto;
+  gap:20px;
+  padding-bottom:10px;
+  scroll-behavior: smooth;
+}
+
+.cards-carousel::-webkit-scrollbar{
+  height:8px;
+}
+
+.cards-carousel::-webkit-scrollbar-thumb{
+  background:#1e90ff;
+  border-radius:4px;
+}
+
+.card{
+  flex: 0 0 250px;
+  background:white;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  padding:20px;
+  text-align:center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-icon{
+  font-size:40px;
+  margin-bottom:15px;
+  display:inline-block;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce{
+  0%,100%{transform: translateY(0);}
+  50%{transform: translateY(-5px);}
+}
+
+.card-text h3{
+  font-size:22px;
+  color:#0a3d62;
+  margin-bottom:10px;
+}
+
+.card-text p{
+  font-size:18px;
+  line-height:1.5;
+}
+
+.card:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+footer{
+  background:#2980b9;
+  color:white;
+  text-align:center;
+  padding:20px;
+  margin-top:40px;
+  font-size:16px;
+}
+
+footer p{
+  margin:5px 0;
+}
+
+body main {
+  padding-top: 90px; 
+}
+
+
+@media (max-width: 768px) {
+
+  /* Header relativo no celular */
+  header {
+    position: relative;
+    box-shadow: none;
+  }
+
+  body main {
+    padding-top: 20px; 
+  }
+
+  .container {
+    flex-direction: column;
+    align-items: center; 
+    padding: 0 15px;
+  }
+
+  .logo {
+    margin-bottom: 10px; 
+  }
+
+  nav {
+    flex-direction: column; 
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    margin-top: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  nav a {
+    display: block;
+    font-size: 18px;
+    margin: 5px 0;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p, .mensagem-acolhedora, .frase-destaque {
+    font-size: 16px;
+  }
+
+  .botoes-hero .botao {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+    padding: 12px 0;
+    font-size: 16px;
+  }
+
+  .imagem-inicial {
+    max-width: 90%;
+    margin: 20px auto;
+  }
+
+  .info h2, .benefits-section h2, .cards-section h2 {
+    font-size: 24px;
+  }
+
+  .info p, .benefits-section p {
+    font-size: 16px;
+  }
+
+  .cards-carousel {
+    flex-direction: row;
+    gap: 15px;
+  }
+
+  .card {
+    flex: 0 0 200px;
+    padding: 15px;
+  }
+
+  .card-text h3 {
+    font-size: 18px;
+  }
+
+  .card-text p {
+    font-size: 14px;
+  }
+
+  footer {
+    font-size: 14px;
+    padding: 15px;
+  }
+}

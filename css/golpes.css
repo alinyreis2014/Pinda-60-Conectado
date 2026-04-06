@@ -1,0 +1,156 @@
+:root {
+  --cor-primaria: #2980b9;
+  --cor-secundaria: #e3e5e6;
+  --cor-texto: #2c3e50;
+  --borda-radius: 16px;
+  --sombra: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: var(--cor-secundaria);
+  color: var(--cor-texto);
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+
+header {
+  background: linear-gradient(135deg,#2980b9,#1f6391);
+  color: white;
+  padding: 2rem 1rem;
+  box-shadow: var(--sombra);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  width: 130px;
+}
+
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+
+
+main.info {
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+}
+
+main h1 {
+  text-align: center;
+  color: var(--cor-primaria);
+  margin-bottom: 2rem;
+}
+
+
+.cards-cursos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+  flex: 1 1 250px;
+  max-width: 260px;
+  min-height: 220px; 
+  background: white;
+  border-radius: var(--borda-radius);
+  box-shadow: var(--sombra);
+  padding: 2rem 1.5rem 3rem 1.5rem; 
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 90px;
+  margin-bottom: 1rem;
+}
+
+.card strong {
+  display: block;
+  font-size: 1.3rem;
+  color: var(--cor-primaria);
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #555;
+  flex-grow: 1; 
+}
+
+
+.seta-card {
+  align-self: flex-end; 
+  font-size: 22px;
+  background: var(--cor-primaria);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.card:hover .seta-card {
+  transform: translateX(5px);
+  background: #1f6391;
+}
+
+
+footer {
+  background: linear-gradient(135deg,#1f6391,#2980b9);
+  color: white;
+  padding: 2rem;
+  margin-top: 3rem;
+  text-align: center;
+}
+
+
+@media (max-width: 768px) {
+  .cards-cursos {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .card {
+    flex: 1 1 45%;
+    max-width: 45%;
+  }
+}

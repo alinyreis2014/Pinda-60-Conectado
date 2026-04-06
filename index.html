@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pinda 60+ Conectado</title>
+<meta name="description" content="Projeto que ajuda idosos a usar tecnologia com segurança e evitar golpes online.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <a href="index.html">
+      <img src="imagens/logo.png" class="logo" alt="Pinda 60+ Conectado">
+    </a>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="golpes.html">Golpes</a>
+      <a href="sobre.html">Sobre</a>
+       <a href="contacto.html">Contato</a>
+       <a href="download.html">Download</a>
+      <a href="quiz.html">Quiz</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero fade-in">
+  <h1>Bem-vindo ao Pinda 60+ Conectado</h1>
+
+  <p>
+    Este site foi criado especialmente para pessoas com 60 anos ou mais da comunidade de Pindamonhangaba,
+    com o objetivo de orientar e ajudar no uso da internet de forma simples, segura e confiável.
+  </p>
+
+  <p>
+    Aqui você encontrará informações importantes sobre golpes digitais, dicas de proteção e orientações
+    práticas para navegar com mais tranquilidade no dia a dia.
+  </p>
+
+  <p>
+    Meu objetivo é promover a inclusão digital, garantindo que todos possam utilizar a tecnologia com
+    mais confiança, autonomia e segurança.
+  </p>
+
+  <p class="frase-destaque">
+    🔒 <strong>A internet pode ser segura quando você sabe como se proteger.</strong>
+  </p>
+
+  <p class="mensagem-acolhedora">
+    💡 Você não está sozinho. Com informação e atenção, é possível evitar golpes e aproveitar tudo o que a internet oferece de bom.
+  </p>
+
+  <div class="botoes-hero">
+    <a href="golpes.html" class="botao">👉 Aprender sobre golpes</a>
+    <a href="quiz.html" class="botao destaque">👉 Testar meus conhecimentos</a>
+  </div>
+
+  <img src="imagens/x.jpeg" alt="Segurança digital para idosos" class="imagem-inicial fade-in">
+</section>
+
+<section class="info fade-in">
+  <h2>Por que este projeto?</h2>
+  <p>Promover a conscientização sobre golpes digitais e oferecer orientações simples que ajudem os idosos a utilizar a internet com mais segurança, autonomia e confiança.</p>
+  <p>Este projeto é dedicado às pessoas com 60 anos ou mais da comunidade de Pindamonhangaba, promovendo inclusão e segurança digital..</p>
+</section>
+
+<section class="benefits-section fade-in">
+  <h2>Benefícios de aprender a se proteger online</h2>
+  <ul class="benefits">
+    <li><span class="icon-animate">🛡️</span><span class="benefit-text">Aprenda a se proteger contra golpes online</span></li>
+    <li><span class="icon-animate">📱</span><span class="benefit-text">Use aplicativos e redes sociais com segurança</span></li>
+    <li><span class="icon-animate">💬</span><span class="benefit-text">Conecte-se com familiares sem medo</span></li>
+    <li><span class="icon-animate">🔑</span><span class="benefit-text">Crie senhas fortes e seguras</span></li>
+  </ul>
+</section>
+
+<section class="cards-section fade-in">
+  <h2>Dicas de Segurança Digital</h2>
+  <div class="cards-carousel">
+    <div class="card">
+      <div class="card-icon">🛡️</div>
+      <div class="card-text">
+        <h3>Segurança Digital</h3>
+        <p>Dicas práticas para proteger suas contas e dispositivos.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🔑</div>
+      <div class="card-text">
+        <h3>Senhas Fortes</h3>
+        <p>Como criar senhas seguras e fáceis de lembrar.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">⚠️</div>
+      <div class="card-text">
+        <h3>Identificar Golpes</h3>
+        <p>Aprenda a reconhecer mensagens suspeitas e links falsos.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">📱</div>
+      <div class="card-text">
+        <h3>Uso de Redes Sociais</h3>
+        <p>Como navegar e se comunicar com segurança online.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>Projeto Educativo • Pinda 60+ Conectado</p>
+  <p>Projeto Extensionista II desenvolvido por Aliny Reis Ramos • Curso de CST em Análise e Desenvolvimento de Sistemas. • 2026</p>
+</footer>>
+
+<script>
+const faders = document.querySelectorAll('.fade-in');
+
+const appearOnScroll = new IntersectionObserver(function(entries, observer){
+  entries.forEach(entry => {
+    if(!entry.isIntersecting) return;
+    entry.target.classList.add('visible');
+    observer.unobserve(entry.target);
+  });
+});
+
+faders.forEach(fader => {
+  appearOnScroll.observe(fader);
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - Pinda 60+ Conectado</title>
+  <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <a href="index.html" class="logo-area">
+      <img src="imagens/logo.png" class="logo" alt="Clique Seguro 60+">
+    </a>
+
+    <nav aria-label="Menu principal">
+      <a href="index.html">Início</a>
+      <a href="golpes.html">Golpes</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="contacto.html" class="ativo">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main class="pagina-contato">
+  <h1>Contato</h1>
+  <p class="mensagem-acolhedora">
+    Se você estiver dúvidas ou precisar de ajuda ,estou aqui para orientar. Entre em contato
+  </p>
+
+  <section class="caixa-contato">
+
+    <article class="contato-cards">
+      <div class="contact-card">
+        <div class="icon-circle">
+          <img src="https://img.icons8.com/ios-filled/50/000000/email.png" alt="Email">
+        </div>
+        <h3>Email</h3>
+        <p>aliny-reis-2014@outlook.com</p>
+        <a href="mailto:aliny-reis-2014@outlook.com">Enviar email</a>
+      </div>
+
+      <div class="contact-card">
+        <div class="icon-circle">
+          <img src="https://img.icons8.com/ios-filled/50/000000/phone.png" alt="Telefone">
+        </div>
+        <h3>Telefone</h3>
+        <p>(12) 99118-9017</p>
+        <a href="tel:+5512991189017">Ligar</a>
+      </div>
+
+      <div class="contact-card">
+        <div class="icon-circle">
+          <img src="https://img.icons8.com/ios-filled/50/000000/marker.png" alt="Localização">
+        </div>
+        <h3>Pindamonhangaba, SP</h3>
+        <p>Brasil</p>
+      </div>
+    </article>
+
+    <section class="contact-form-section" aria-label="Formulário de contato">
+      <form id="contact-form">
+        <label for="name">Nome</label>
+        <input type="text" id="name" name="name" placeholder="Seu nome completo" required>
+        <span class="error-message" id="error-name">Por favor, insira seu nome.</span>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+        <span class="error-message" id="error-email">Por favor, insira um email válido.</span>
+
+        <label for="message">Mensagem</label>
+        <textarea id="message" name="message" rows="6" placeholder="Digite sua mensagem" required></textarea>
+        <span class="error-message" id="error-message">A mensagem não pode estar vazia.</span>
+
+        <button type="button" id="send-email">Enviar</button>
+      </form>
+    </section>
+
+  </section>
+</main>
+
+<!-- Seção Minha Missão -->
+<section class="secao-missao">
+  <h2>💡 Minha Missão</h2>
+  <p class="missao-frase">
+    “A informação é a principal defesa contra golpes digitais.
+     A proteção com os idosos começa  com  conhecimento e atenção.”
+  </p>
+  <p class="footer-icones">🔒 💻 ❤️ ✨</p>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>Projeto Educativo • Pinda 60+ Conectado</p>
+  <p>Projeto Extensionista II desenvolvido por Aliny Reis Ramos • Curso de CST em Análise e Desenvolvimento de Sistemas. • 2026</p>
+</footer>>>
+
+<script>
+document.getElementById('send-email').addEventListener('click', function() {
+  const nameField = document.getElementById('name');
+  const emailField = document.getElementById('email');
+  const messageField = document.getElementById('message');
+
+  let valid = true;
+  document.querySelectorAll('.error-message').forEach(e => e.style.display = 'none');
+
+  if(nameField.value.trim() === "") {
+    document.getElementById('error-name').style.display = 'block';
+    valid = false;
+  }
+
+  const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+  if(!emailPattern.test(emailField.value.trim())) {
+    document.getElementById('error-email').style.display = 'block';
+    valid = false;
+  }
+
+  if(messageField.value.trim() === "") {
+    document.getElementById('error-message').style.display = 'block';
+    valid = false;
+  }
+
+  if(valid){
+    const mailtoLink = `mailto:aliny-reis-2014@outlook.com?subject=Contato do Site&body=Nome: ${encodeURIComponent(nameField.value)}%0AEmail: ${encodeURIComponent(emailField.value)}%0AMensagem: ${encodeURIComponent(messageField.value)}`;
+    window.location.href = mailtoLink;
+  }
+});
+</script>
+
+</body>
+</html>

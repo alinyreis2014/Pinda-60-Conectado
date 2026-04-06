@@ -1,0 +1,134 @@
+:root {
+  --cor-primaria: #2980b9;
+  --cor-secundaria: #e3e5e6;
+  --cor-texto: #2c3e50;
+  --borda-radius: 16px;
+  --sombra: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: var(--cor-secundaria);
+  color: var(--cor-texto);
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+header {
+  background: linear-gradient(135deg,#2980b9,#1f6391);
+  color: white;
+  padding: 2rem 1rem;
+  box-shadow: var(--sombra);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  width: 130px;
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  font-size: 1.4rem;
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  display: block;
+  width: 0%;
+  height: 3px;
+  background: white;
+  transition: width 0.3s;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+main.info {
+  max-width: 700px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+}
+
+main.info h1 {
+  text-align: center;
+  color: var(--cor-primaria);
+  margin-bottom: 2rem;
+}
+
+.download-card {
+  background: white;
+  border-radius: var(--borda-radius);
+  box-shadow: var(--sombra);
+  padding: 2rem 2rem 3rem 2rem;
+  text-align: center;
+}
+
+.download-card p {
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.download-card ol {
+  text-align: left;
+  margin: 1rem 0 2rem 0;
+  padding-left: 1.5rem;
+}
+
+.download-card li {
+  margin-bottom: 0.8rem;
+}
+
+/* Botão de download */
+.download-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  padding: 18px 40px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.download-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+footer {
+  background: linear-gradient(135deg,#1f6391,#2980b9);
+  color: white;
+  padding: 2rem;
+  margin-top: 3rem;
+  text-align: center;
+}
